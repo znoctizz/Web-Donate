@@ -1,0 +1,22 @@
+# --- FOLDER UTAMA ---
+node_modules/
+.env
+.env.local
+.DS_Store
+
+# --- BACKEND ---
+backend/node_modules/
+backend/.env
+
+# --- FRONTEND ---
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+
+# --- SMART CONTRACTS (Penting!) ---
+# Jangan upload file hasil kompilasi atau kunci privat
+smart-contracts/node_modules/
+smart-contracts/artifacts/
+smart-contracts/cache/
+smart-contracts/typechain/
+smart-contracts/.env
